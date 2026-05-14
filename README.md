@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hello friend!! 👋
+
+My name is Fernanda and I'm a student learning Front End Web Development.
+
+Besides that, I already worked as a Math teacher, Statistic Consultant and Backend Developer.
+Yes, I've tried a lot of things, because I'm searching a career that I really love. I think I'm on my way. 😁 
+
+If you navegate inside my repositories, you'll probably see what I've been learning during my journey as Front End student. 
+
+So, be nice if you leave a comment, I'm just starting my journey. 📖 💻 
 
 <!--
 **feakazawa/feakazawa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
